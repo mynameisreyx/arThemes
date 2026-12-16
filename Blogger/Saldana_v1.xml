@@ -2,8 +2,8 @@
 <!DOCTYPE html>
 <html b:defaultwidgetversion='2' b:layoutsVersion='3' b:version='3' class='v3' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 	<head>
-		<script async='async' data-ad-client='pub-1829177211349318' src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'/>
- 		<script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-CL3EJ2GPCE'/>
+		<script async='async' data-ad-client='<your-google-analytics-id>' src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'/>
+ 		<script async='async' src='https://www.googletagmanager.com/gtag/js?id=<google-analytics-id>'/>
 		<script>
   			window.dataLayer = window.dataLayer || [];
   			function gtag(){dataLayer.push(arguments);}
