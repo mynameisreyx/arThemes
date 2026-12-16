@@ -58,9 +58,9 @@ wordpress/barbel-editorial/
 └── style.css       # Theme metadata
 ```
 
-## Blogger: ScrapIronX
+## Blogger: Saldana
 
-This is a prototype Blogger XML template named **ScrapIronX — Independent Blogger Theme Prototype** (version 0.2).
+A magazine style template made for Blogger.
 
 ### Installation
 
